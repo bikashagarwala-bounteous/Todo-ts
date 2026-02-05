@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-200 to-indigo-200 min-h-screen p-4 md:p-6">
+
+    <h1 class="text-3xl md:text-4xl font-extrabold text-center mb-6">🧸 My Todo List</h1>
+
+    <div class="mx-auto max-w-7xl">
+
+        <button id="addTodoBtn"
+            class="w-full md:w-1/3 block mx-auto mb-6 bg-yellow-300 py-3 rounded-2xl font-bold shadow-md hover:bg-yellow-400 transition-colors">
+            ➕ Add Todo
+        </button>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+
+            <div class="bg-white/60 rounded-2xl p-4 shadow-sm">
+                <h2 class="font-extrabold text-xl mb-3 text-center">🏠 Home</h2>
+                <ul id="homeList" class="space-y-3"></ul>
+            </div>
+
+            <div class="bg-white/60 rounded-2xl p-4 shadow-sm">
+                <h2 class="font-extrabold text-xl mb-3 text-center">📋 Todo</h2>
+                <ul id="todoList" class="space-y-3"></ul>
+            </div>
+
+            <div class="bg-white/60 rounded-2xl p-4 shadow-sm">
+                <h2 class="font-extrabold text-xl mb-3 text-center">🚧 In Progress</h2>
+                <ul id="progressList" class="space-y-3"></ul>
+            </div>
+
+            <div class="bg-white/60 rounded-2xl p-4 shadow-sm">
+                <h2 class="font-extrabold text-xl mb-3 text-center">✅ Done</h2>
+                <ul id="doneList" class="space-y-3"></ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="add-modal"></div>
+    <div class="view-modal"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
